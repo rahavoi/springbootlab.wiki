@@ -1,3 +1,3 @@
-`spring boot HelloController.groovy`
+`spring run HelloController.groovy`
 
 That's it!
