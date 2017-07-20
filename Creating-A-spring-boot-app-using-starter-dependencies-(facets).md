@@ -3,4 +3,8 @@ This will create an app with the listed facets. Springboot uses transitive start
 
 After the app is generated, you can check the list of dependencies that were used:
 
+Gradle:
 `gradle dependencies`
+
+Maven:
+`mvn dependency:tree`
