@@ -3,4 +3,4 @@
 That's it!
 
 Gradle:
-'gradle clean bootRun'
+`gradle clean bootRun`
